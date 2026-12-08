@@ -79,3 +79,6 @@
 [2026-12-06T20:59:59+00:00] BANXICO SF43718: 2999 periodos capturados
 [2026-12-06T20:59:59+00:00] BANXICO SP1: 142 periodos capturados
 [2026-12-06T20:59:59+00:00] SNIIM: falta SNIIM_PRODUCTO_ID; se omite esta fuente
+[2026-12-08T02:41:50+00:00] BANXICO SF43718: 3000 periodos capturados
+[2026-12-08T02:41:50+00:00] BANXICO SP1: 142 periodos capturados
+[2026-12-08T02:41:51+00:00] SNIIM: falta SNIIM_PRODUCTO_ID; se omite esta fuente
